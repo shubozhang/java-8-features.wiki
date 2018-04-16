@@ -40,26 +40,26 @@ new package: java.util.function // with a rich set of functional interfaces
 public interface Supplier<T>{ T get(); };
 ```
 
-//2) Consumer / BiConsumer: an operation that accepts one or two input arguments and returns no result
+// 2) Consumer / BiConsumer: an operation that accepts one or two input arguments and returns no result
 ```
 public interface Consumer<T> { void accept(T t); };
 public interface BiConsumer<T, U>{ void accept(T t, U u); };
 ```
 
-//3) Predicate / BiPredicate: Represents a predicate (boolean-valued function) of one argument.
+// 3) Predicate / BiPredicate: Represents a predicate (boolean-valued function) of one argument.
 ```
 public interface Predicate<T> { boolean test(T t);};
 public interface BiPredicate<T, U> { boolean test(T t, U u);};
 ```
 
-//4) Function / BiFunction : Represents a function that accepts one argument and produces a result.
+// 4) Function / BiFunction : Represents a function that accepts one argument and produces a result.
 ```
 public interface Function<T,R>{ R apply(T t);};
 public interface BiFunction<T,U,R> { R apply(T t, U u); }
 ```
 
-//BinaryOperator / UnaryOperatorRepresents an operation on a single operand that produces a result of the same type as its operand. 
-//This is a specialization of Function for the case where the operand and result are of the same type.
+// BinaryOperator / UnaryOperatorRepresents an operation on a single operand that produces a result of the same type as its operand. 
+// This is a specialization of Function for the case where the operand and result are of the same type.
 ```
 public interface UnaryOperator<T> extends Function<T,R>{}
 public interface BinaryOperator<T> extends BiFunction<T,U,R>{}

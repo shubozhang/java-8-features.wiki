@@ -8,11 +8,11 @@ Functional interface examples:
 public interface Runnable{ run(); }
 ```
 ```
-public interface Comparator<T>{ int compare(T t1, T, t2); };
+public interface Comparator<T>{ int compare(T t1, T, t2); }
 ```
 
 ```
-public interface FileFilter{ boolean accept(File pathname); };
+public interface FileFilter{ boolean accept(File pathname); }
 ```
 Note: methods from Object class don't count.
 

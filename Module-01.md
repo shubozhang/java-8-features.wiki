@@ -1,4 +1,4 @@
-1.1 What is a Lambda expression for:
+#### 1.1 What is a Lambda expression for:
 * To make instances of anonymous classes easier to write and read.
 * Another way to write anonymous classes
 * What is the type of a lambda expression? It is a functional interface which has only one abstract method.
@@ -32,14 +32,12 @@ Note: methods from Object class don't count.
 new package: java.util.function // with a rich set of functional interfaces
 ```
 
-4 categories:
-
-//1) Supplier: NO input argument but returns a result.  
+* 4 categories:
+// 1) Supplier: NO input argument but returns a result.  
 // NOTE: This may return different values when it is being called more than once.
 ```
 public interface Supplier<T>{ T get(); };
 ```
-
 
 //2) Consumer / BiConsumer: an operation that accepts one or two input arguments and returns no result
 ```
@@ -80,7 +78,6 @@ Comparator<Integer> c = Integer::compare;
 * Where are out objects? Most of the time in a Collection(or maybe a List, a Set or a Map)
 
 * Process data with lambdas
-
 ```
 List<Customer> list
 list.forEach(customer -> System.out.println(customer));
@@ -105,7 +102,6 @@ public interface Iterable<E> {
 ```
 
 * Examples of new patterns
-
 ```
 Predicate<String> p1 = s -> s.length() < 20;
 Predicate<String> p2 = s -> s.length() > 10;

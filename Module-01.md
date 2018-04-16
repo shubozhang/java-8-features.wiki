@@ -33,6 +33,7 @@ new package: java.util.function // with a rich set of functional interfaces
 ```
 
 * 4 categories:
+
 // 1) Supplier: NO input argument but returns a result.  
 // NOTE: This may return different values when it is being called more than once.
 ```

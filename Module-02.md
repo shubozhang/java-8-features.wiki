@@ -5,7 +5,7 @@
    * Operations on a Stream
 
 
-#### 2.1.Map /Filter /Reduce
+#### 2.1 Map /Filter /Reduce
 * Mapping
     * The mapping step takes a List<Person> and returns a List<Integer>.
     * The size of both lists is the same.
